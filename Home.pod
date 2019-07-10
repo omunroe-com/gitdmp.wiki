@@ -1,5 +1,0 @@
-=head1 B<gitdmp>
-
-1. L<Github Help|https://help.github.com>
-
-2. 
